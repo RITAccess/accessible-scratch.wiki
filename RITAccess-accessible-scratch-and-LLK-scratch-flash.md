@@ -1,0 +1,1 @@
+It is our hope that this project will become a stable realization of an accessible version of the scratch project, which could be used by people who are visually impaired and do not use a mouse. Once stable, the current plan is to build on the current project, and generate a pull-request on the original LLK/scratch-flash project hosted on github.
