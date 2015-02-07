@@ -15,4 +15,12 @@
 6. Disable the Chrome Flash player (under `Google\Chrome\Applications\...`)
 
 ### Setting the Debugger in IntelliJ
+0. Open the project as a folder in IntelliJ
 *You can follow these instructions [here](https://www.jetbrains.com/idea/help/build-configuration.html) specifically, under *Managing build configurations and their settings**
+1. Open the Project Structure dialog (`ctrl+shift+alt+s`)
+2. Under _Project Settings_, select _Modules_
+3. Remove the already existing accessible-scratch folder (*this won't delete your folders*)
+4. Select Add > New Module
+5. Use the following settings
+![image](https://cloud.githubusercontent.com/assets/326557/6089986/724e7bfe-ae3a-11e4-942d-2cdaa16c5908.png)
+6. Name the module accessible-scratch (and delete the preceding version of the name in the directories)
