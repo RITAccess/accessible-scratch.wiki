@@ -15,4 +15,4 @@
 6. Disable the Chrome Flash player (under `Google\Chrome\Applications\...`)
 
 ### Setting the Debugger in IntelliJ
-Follow these instructions (specifically, under *Managing build configurations and their settings*)
+*You can follow these instructions [here](https://www.jetbrains.com/idea/help/build-configuration.html) specifically, under *Managing build configurations and their settings**
