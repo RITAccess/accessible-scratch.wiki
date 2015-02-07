@@ -26,4 +26,4 @@
 6. Name the module accessible-scratch (and delete the preceding version of the name in the directories)
 7. You'll need to edit some settings for the modules, under *Project Structure*, set the Main class to *Scratch* and the Output folder to `...\accessible-scratch\bin`
 8. under the compiler options for the module, paste the following text under _Additional compiler options_, with your project path:
-`-library-path+=C:\Users\<Username>\Documents\GitHub\accessible-scratch\libs\blooddy_crypto.swc,C:\Users\<Username>\Documents\GitHub\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
+`-library-path+=<...>\accessible-scratch\libs\blooddy_crypto.swc,<...>\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
