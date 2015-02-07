@@ -28,3 +28,4 @@
 8. under the compiler options for the module, paste the following text under _Additional compiler options_, with your project path:
 `-library-path+=<...>\accessible-scratch\libs\blooddy_crypto.swc,<...>\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
 9. You can _Make Project_ to validate that you set up everything correctly.
+10. After that you should be able to debug
