@@ -6,3 +6,6 @@ http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7f60
 
 Tool for viewing flash accessibility tree:
 http://www.eclipse.org/actf/downloads/tools/aDesigner/index.php
+
+AccConst reference:
+http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/accessibility/AccConst.html
