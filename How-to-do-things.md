@@ -1,5 +1,5 @@
 ##Installing
-1. install 32 bit java (ensure that it is listed on your path)
+1. install [32 bit java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (ensure that it is listed on your path)
 2. install node
 3. in the root directory, run `npm install`
 4. `npm run build`
