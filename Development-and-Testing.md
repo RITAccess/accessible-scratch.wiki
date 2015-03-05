@@ -36,7 +36,7 @@ _if it fails, try cloning the repo again and doing a fresh `npm install`_
 ![image](https://cloud.githubusercontent.com/assets/326557/6511811/2a1b17f8-c33d-11e4-8148-ac4762c23538.png)
 10. You'll need to edit some settings for the modules, under *Project Structure*, set the Main class to *Scratch* and the Output folder to `...\accessible-scratch\bin`
 ![image](https://cloud.githubusercontent.com/assets/326557/6513658/7690ec54-c34a-11e4-8b60-aa7691d1eec2.png)
-11. under the compiler options for the module, paste the following text under _Additional compiler options_, **with your project path**:
-`-library-path+=**<...>**\accessible-scratch\libs\blooddy_crypto.swc,**<...>**\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
+11. under the compiler options for the module, paste the following text under _Additional compiler options_, **with your project path in place of <...>**:
+`-library-path+=<...>\accessible-scratch\libs\blooddy_crypto.swc,<...>\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
 12. You can _Make Project_ to validate that you set up everything correctly.
 13. After that you should be able to debug
