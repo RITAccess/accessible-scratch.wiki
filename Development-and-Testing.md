@@ -17,8 +17,9 @@
 ![image](https://cloud.githubusercontent.com/assets/326557/6511424/cf78a718-c33a-11e4-9f70-f4a0830e0a12.png)
 
 ### Setting the Debugger in IntelliJ
+
+
 0. Open the project as a folder in IntelliJ
-*You can follow these instructions [here](https://www.jetbrains.com/idea/help/build-configuration.html) specifically, under *Managing build configurations and their settings**
 1. Open the Project Structure dialog (`ctrl+shift+alt+s`)
 2. Under _Project Settings_, select _Modules_
 3. Remove the already existing accessible-scratch folder (*this won't delete your folders*)
