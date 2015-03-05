@@ -43,8 +43,8 @@ _if it fails, try cloning the repo again and doing a fresh `npm install`_
 ```
  --static-link-runtime-shared-libraries=true --accessible
 ```
-14. The final page should look something like this...
-![image](https://cloud.githubusercontent.com/assets/326557/6517402/9692b884-c368-11e4-8f76-bc767a69ba55.png)
 
+14. The final page should look something like this...
+[![image](https://cloud.githubusercontent.com/assets/326557/6517402/9692b884-c368-11e4-8f76-bc767a69ba55.png)](https://cloud.githubusercontent.com/assets/326557/6517402/9692b884-c368-11e4-8f76-bc767a69ba55.png)
 15. You can _Make Project_ to validate that you set up everything correctly.
 16. After that you should be able to click on the bug icon to start debugging in chrome
