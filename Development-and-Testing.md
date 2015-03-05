@@ -27,9 +27,14 @@
 4. Select Add > New Module
 5. Use the following settings
 ![image](https://cloud.githubusercontent.com/assets/326557/6089986/724e7bfe-ae3a-11e4-942d-2cdaa16c5908.png)
-6. Name the module accessible-scratch (and delete the preceding version of the name in the directories)
-7. You'll need to edit some settings for the modules, under *Project Structure*, set the Main class to *Scratch* and the Output folder to `...\accessible-scratch\bin`
-8. under the compiler options for the module, paste the following text under _Additional compiler options_, with your project path:
+6. If you need to add the flex sdk, first click the `...` near Flex/AIR sdk
+7. Add a new Flex/AIR sdk, and select the following directory in the file browser: `\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk`
+8. Click OK to continue with the settings page in step 5.
+9. Name the module accessible-scratch (and delete the preceding version of the name in the directories)
+![image](https://cloud.githubusercontent.com/assets/326557/6511811/2a1b17f8-c33d-11e4-8148-ac4762c23538.png)
+10. You'll need to edit some settings for the modules, under *Project Structure*, set the Main class to *Scratch* and the Output folder to `...\accessible-scratch\bin`
+![image](https://cloud.githubusercontent.com/assets/326557/6511887/d3e778e4-c33d-11e4-9273-456d4af8a3a8.png)
+11. under the compiler options for the module, paste the following text under _Additional compiler options_, with your project path:
 `-library-path+=<...>\accessible-scratch\libs\blooddy_crypto.swc,<...>\accessible-scratch\node_modules\flex-sdk\lib\flex_sdk\frameworks\libs -define=SCRATCH::allow3d,true -static-link-runtime-shared-libraries=true`
-9. You can _Make Project_ to validate that you set up everything correctly.
-10. After that you should be able to debug
+12. You can _Make Project_ to validate that you set up everything correctly.
+13. After that you should be able to debug
