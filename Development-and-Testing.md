@@ -5,6 +5,8 @@
 4. `npm run build`
 5. Launch in your browser of choice `bin\scratch.swf`
 
+_if it fails, try cloning the repo again and doing a fresh `npm install`_
+
 ##Debugging (in IntelliJ and Chrome)
 ### Installing Flash Debug for Chrome
 1. Navigate to `chrome://plugins/`
