@@ -37,7 +37,7 @@ _if it fails, try cloning the repo again and doing a fresh `npm install`_
 10. You'll need to edit some settings for the modules, under *Project Structure*, set the Main class to *Scratch* and the Output folder to `...\accessible-scratch\bin`
 [![image](https://cloud.githubusercontent.com/assets/326557/6513658/7690ec54-c34a-11e4-8b60-aa7691d1eec2.png)](https://cloud.githubusercontent.com/assets/326557/6513658/7690ec54-c34a-11e4-8b60-aa7691d1eec2.png)
 11. Make sure you have all of the following dependencies listed below in the dependencies tab.
-[![image](https://cloud.githubusercontent.com/assets/326557/6517356/3a0e8372-c368-11e4-87e9-4c796003b27f.png)](https://cloud.githubusercontent.com/assets/326557/6517356/3a0e8372-c368-11e4-87e9-4c796003b27f.png)
+[![image](https://cloud.githubusercontent.com/assets/326557/6517482/71b51bf0-c369-11e4-986b-665a96af4f78.png)](https://cloud.githubusercontent.com/assets/326557/6517482/71b51bf0-c369-11e4-986b-665a96af4f78.png)
 12. Under the compiler options for the module, add the conditional compiler options for SCRATCH::allow3d, which you can set to `true`
 13. Paste the following text under _Additional compiler options_
 ```
