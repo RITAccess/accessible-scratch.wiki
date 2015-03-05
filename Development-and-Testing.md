@@ -11,8 +11,8 @@
 2. Disable *Adobe Flash Player*
 3. Install the debug version for Chromium and Opera here: http://www.adobe.com/support/flashplayer/downloads.html
 4. Navigate to `chrome://plugins/`
-5. Expand the details tab
-6. Disable the Chrome Flash player (under `Google\Chrome\Applications\...`)
+5. Expand the details tab (located at the top right of the table)
+6. Make sure that the Chrome Flash player (under `Google\Chrome\Applications\...`) is disabled, and the one under `system32\Macromed\Flash\...` is enabled.
 
 ### Setting the Debugger in IntelliJ
 0. Open the project as a folder in IntelliJ
