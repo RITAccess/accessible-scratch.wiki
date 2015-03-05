@@ -7,7 +7,7 @@
 
 ##Debugging (in IntelliJ and Chrome)
 ### Installing Flash Debug for Chrome
-1. Navigate to chrome://plugins/
+1. Navigate to `chrome://plugins/`
 2. Disable *Adobe Flash Player*
 3. Install the debug version for Chromium and Opera here: http://www.adobe.com/support/flashplayer/downloads.html
 4. Navigate to `chrome://plugins/`
