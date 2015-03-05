@@ -18,6 +18,7 @@
 
 ### Setting the Debugger in IntelliJ
 
+*You can follow these instructions [here](https://www.jetbrains.com/idea/help/build-configuration.html) specifically, under *Managing build configurations and their settings**
 
 0. Open the project as a folder in IntelliJ
 1. Open the Project Structure dialog (`ctrl+shift+alt+s`)
