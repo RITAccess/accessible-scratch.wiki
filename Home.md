@@ -1,3 +1,5 @@
+Check out our Waffle page here! https://waffle.io/RITAccess/accessible-scratch
+
 ## Accessible-Scratch (a fork of Scratch 2.0 editor and player)
 This project is a RIT sponsored research endeavor under the Software Engineering undergraduate research department, which hopes to make the scratch programming tool more accessible. This contains the open source version of Scratch 2.0 and the core code for the official version found on http://scratch.mit.edu. This code has been released under the GPL version 2 license. Forks can be released under the GPL v2 or any later version of the GPL.  
 
